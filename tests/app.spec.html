@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Quote Generator Tests</title>
+    <style>
+        body { font-family: sans-serif; margin: 2rem; }
+        .test-suite { margin-bottom: 1rem; border-left: 2px solid #eee; padding-left: 1rem; }
+        .test-result { margin-bottom: 0.5rem; }
+        .pass { color: green; }
+        .fail { color: red; }
+        .summary { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Quote Generator Tests</h1>
+    <div id="results"></div>
+
+    <script type="module">
+        import { initQuotes, getRandomQuote, filterQuotes } from '../assets/js/quotes.js';
+        import { initStore, updateSetting, getSettings, toggleFavorite, isFavorite } from '../assets/js/store.js';
+
+        const resultsContainer = document.getElementById('results');
+        let assertions = 0;
+        let failures = 0;
+
+        function assert(condition, message) {
+            assertions++;
+            const pass = condition;
+            if (!pass) {
+                failures++;
+            }
+            const resultEl = document.createElement('div');
+            resultEl.className = 'test-result ' + (pass ? 'pass' : 'fail');
+            resultEl.textContent = `${pass ? '✅' : '❌'} ${message}`;
+            resultsContainer.appendChild(resultEl);
+        }
+
+        function describe(name, fn) {
+            const suiteEl = document.createElement('div');
+            suiteEl.className = 'test-suite';
+            const titleEl = document.createElement('h3');
+            titleEl.textContent = name;
+            resultsContainer.appendChild(titleEl);
+            resultsContainer.appendChild(suiteEl);
+            fn();
+        }
+
+        async function runTests() {
+            await describe('Quotes Logic', async () => {
+                await initQuotes();
+                const quotes = filterQuotes({});
+                assert(quotes.length > 50, 'loads quotes.json');
+
+                const randomQuote = getRandomQuote();
+                assert(typeof randomQuote === 'object' && randomQuote.text, 'random returns a quote object');
+
+                const inspirationQuotes = filterQuotes({ tag: 'inspiration' });
+                assert(inspirationQuotes.length > 0, 'filters by tag');
+
+                const einsteinQuotes = filterQuotes({ author: 'Einstein' });
+                assert(einsteinQuotes.length > 0, 'filters by author');
+            });
+
+            describe('Store Logic', () => {
+                initStore();
+                
+                // Theme settings
+                const initialTheme = getSettings().theme;
+                updateSetting('theme', 'dark');
+                assert(getSettings().theme === 'dark', 'theme setting persists');
+                localStorage.clear(); // Reset for next test
+                initStore();
+                assert(getSettings().theme !== 'dark', 'theme setting resets after clear');
+
+                // Favorites
+                const quoteId = 5;
+                assert(!isFavorite(quoteId), 'quote is not favorite initially');
+                toggleFavorite(quoteId);
+                assert(isFavorite(quoteId), 'favorite persists across reloads');
+                localStorage.clear();
+            });
+
+            // Summary
+            const summaryEl = document.createElement('div');
+            summaryEl.className = 'summary';
+            summaryEl.textContent = `
+                ${assertions} assertions, ${failures} failures.
+            `;
+            resultsContainer.appendChild(summaryEl);
+        }
+
+        runTests();
+    </script>
+</body>
+</html>

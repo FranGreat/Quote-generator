@@ -1,0 +1,33 @@
+
+:root {
+    --brand-primary: hsl(210, 90%, 50%);
+    --brand-secondary: hsl(180, 70%, 40%);
+
+    --text-primary: hsl(210, 10%, 20%);
+    --text-secondary: hsl(210, 10%, 40%);
+    --text-accent: hsl(210, 90%, 50%);
+    --text-inverse: hsl(0, 0%, 100%);
+
+    --bg-primary: hsl(0, 0%, 100%);
+    --bg-secondary: hsl(210, 20%, 98%);
+    --bg-tertiary: hsl(210, 20%, 94%);
+
+    --border-primary: hsl(210, 15%, 88%);
+    --border-secondary: hsl(210, 15%, 92%);
+
+    --shadow-small: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    --shadow-medium: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    --shadow-large: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 1rem;
+
+    --focus-ring: 2px solid var(--brand-primary);
+}

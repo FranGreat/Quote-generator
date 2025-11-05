@@ -1,0 +1,423 @@
+
+[
+  {
+    "text": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela",
+    "tags": ["inspiration", "resilience"]
+  },
+  {
+    "text": "The way to get started is to quit talking and begin doing.",
+    "author": "Walt Disney",
+    "tags": ["inspiration", "motivation"]
+  },
+  {
+    "text": "Your time is limited, so don't waste it living someone else's life. Don't be trapped by dogma – which is living with the results of other people's thinking.",
+    "author": "Steve Jobs",
+    "tags": ["life", "inspiration"]
+  },
+  {
+    "text": "If life were predictable it would cease to be life, and be without flavor.",
+    "author": "Eleanor Roosevelt",
+    "tags": ["life", "inspiration"]
+  },
+  {
+    "text": "If you look at what you have in life, you'll always have more. If you look at what you don't have in life, you'll never have enough.",
+    "author": "Oprah Winfrey",
+    "tags": ["life", "inspiration"]
+  },
+  {
+    "text": "If you set your goals ridiculously high and it's a failure, you will fail above everyone else's success.",
+    "author": "James Cameron",
+    "tags": ["inspiration", "motivation"]
+  },
+  {
+    "text": "Life is what happens when you're busy making other plans.",
+    "author": "John Lennon",
+    "tags": ["life"]
+  },
+  {
+    "text": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "tags": ["inspiration", "dreams"]
+  },
+  {
+    "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+    "author": "Benjamin Franklin",
+    "tags": ["education", "learning"]
+  },
+  {
+    "text": "It is during our darkest moments that we must focus to see the light.",
+    "author": "Aristotle",
+    "tags": ["inspiration", "resilience"]
+  },
+  {
+    "text": "Whoever is happy will make others happy too.",
+    "author": "Anne Frank",
+    "tags": ["happiness", "life"]
+  },
+  {
+    "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson",
+    "tags": ["inspiration", "leadership"]
+  },
+  {
+    "text": "You will face many defeats in life, but never let yourself be defeated.",
+    "author": "Maya Angelou",
+    "tags": ["inspiration", "resilience"]
+  },
+  {
+    "text": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "tags": ["courage", "fear"]
+  },
+  {
+    "text": "Never let the fear of striking out keep you from playing the game.",
+    "author": "Babe Ruth",
+    "tags": ["courage", "sports"]
+  },
+  {
+    "text": "Life is either a daring adventure or nothing at all.",
+    "author": "Helen Keller",
+    "tags": ["life", "adventure"]
+  },
+  {
+    "text": "Many of life's failures are people who did not realize how close they were to success when they gave up.",
+    "author": "Thomas A. Edison",
+    "tags": ["perseverance", "failure"]
+  },
+  {
+    "text": "You have brains in your head. You have feet in your shoes. You can steer yourself any direction you choose.",
+    "author": "Dr. Seuss",
+    "tags": ["humour", "life"]
+  },
+  {
+    "text": "The only impossible journey is the one you never begin.",
+    "author": "Tony Robbins",
+    "tags": ["inspiration", "motivation"]
+  },
+  {
+    "text": "In this life we cannot do great things. We can only do small things with great love.",
+    "author": "Mother Teresa",
+    "tags": ["love", "kindness"]
+  },
+  {
+    "text": "Only a life lived for others is a life worthwhile.",
+    "author": "Albert Einstein",
+    "tags": ["life", "service"]
+  },
+  {
+    "text": "The purpose of our lives is to be happy.",
+    "author": "Dalai Lama",
+    "tags": ["happiness", "life"]
+  },
+  {
+    "text": "You only live once, but if you do it right, once is enough.",
+    "author": "Mae West",
+    "tags": ["humour", "life"]
+  },
+  {
+    "text": "Go confidently in the direction of your dreams! Live the life you've imagined.",
+    "author": "Henry David Thoreau",
+    "tags": ["dreams", "inspiration"]
+  },
+  {
+    "text": "The two most important days in your life are the day you are born and the day you find out why.",
+    "author": "Mark Twain",
+    "tags": ["life", "purpose"]
+  },
+  {
+    "text": "I have learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel.",
+    "author": "Maya Angelou",
+    "tags": ["kindness", "relationships"]
+  },
+  {
+    "text": "The best way to predict the future is to create it.",
+    "author": "Peter Drucker",
+    "tags": ["creativity", "leadership"]
+  },
+  {
+    "text": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson",
+    "tags": ["individuality", "self-esteem"]
+  },
+  {
+    "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Will Durant",
+    "tags": ["philosophy", "habits"]
+  },
+  {
+    "text": "The mind is everything. What you think you become.",
+    "author": "Buddha",
+    "tags": ["mindfulness", "philosophy"]
+  },
+  {
+    "text": "An unexamined life is not worth living.",
+    "author": "Socrates",
+    "tags": ["philosophy", "self-reflection"]
+  },
+  {
+    "text": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates",
+    "tags": ["philosophy", "humility"]
+  },
+  {
+    "text": "I think, therefore I am.",
+    "author": "René Descartes",
+    "tags": ["philosophy", "self-awareness"]
+  },
+  {
+    "text": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "tags": ["philosophy", "purpose"]
+  },
+  {
+    "text": "That which does not kill us makes us stronger.",
+    "author": "Friedrich Nietzsche",
+    "tags": ["resilience", "strength"]
+  },
+  {
+    "text": "The journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "tags": ["perseverance", "motivation"]
+  },
+  {
+    "text": "Be the change that you wish to see in the world.",
+    "author": "Mahatma Gandhi",
+    "tags": ["inspiration", "activism"]
+  },
+  {
+    "text": "No one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt",
+    "tags": ["self-esteem", "confidence"]
+  },
+  {
+    "text": "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.",
+    "author": "Martin Luther King Jr.",
+    "tags": ["love", "peace"]
+  },
+  {
+    "text": "The time is always right to do what is right.",
+    "author": "Martin Luther King Jr.",
+    "tags": ["integrity", "activism"]
+  },
+  {
+    "text": "If you want to lift yourself up, lift up someone else.",
+    "author": "Booker T. Washington",
+    "tags": ["kindness", "service"]
+  },
+  {
+    "text": "The only thing standing between you and your goal is the bullshit story you keep telling yourself as to why you can't achieve it.",
+    "author": "Jordan Belfort",
+    "tags": ["motivation", "humour"]
+  },
+  {
+    "text": "I'm not a businessman; I'm a business, man!",
+    "author": "Jay-Z",
+    "tags": ["humour", "business"]
+  },
+  {
+    "text": "The best revenge is massive success.",
+    "author": "Frank Sinatra",
+    "tags": ["success", "motivation"]
+  },
+  {
+    "text": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas A. Edison",
+    "tags": ["failure", "perseverance"]
+  },
+  {
+    "text": "A successful man is one who can lay a firm foundation with the bricks others have thrown at him.",
+    "author": "David Brinkley",
+    "tags": ["success", "resilience"]
+  },
+  {
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "tags": ["success", "failure", "courage"]
+  },
+  {
+    "text": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "author": "Ralph Waldo Emerson",
+    "tags": ["self-awareness", "potential"]
+  },
+  {
+    "text": "The only limit to our realization of tomorrow will be our doubts of today.",
+    "author": "Franklin D. Roosevelt",
+    "tags": ["doubt", "potential"]
+  },
+  {
+    "text": "Creativity is intelligence having fun.",
+    "author": "Albert Einstein",
+    "tags": ["creativity", "humour"]
+  },
+  {
+    "text": "If you are working on something that you really care about, you don’t have to be pushed. The vision pulls you.",
+    "author": "Steve Jobs",
+    "tags": ["passion", "motivation"]
+  },
+  {
+    "text": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+    "author": "Zig Ziglar",
+    "tags": ["personal-growth", "goals"]
+  },
+  {
+    "text": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "tags": ["belief", "motivation"]
+  },
+  {
+    "text": "Everything you’ve ever wanted is on the other side of fear.",
+    "author": "George Addair",
+    "tags": ["fear", "courage"]
+  },
+  {
+    "text": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+    "author": "Amelia Earhart",
+    "tags": ["action", "perseverance"]
+  },
+  {
+    "text": "You can't use up creativity. The more you use, the more you have.",
+    "author": "Maya Angelou",
+    "tags": ["creativity", "art"]
+  },
+  {
+    "text": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb",
+    "tags": ["action", "procrastination"]
+  },
+  {
+    "text": "It's not the years in your life that count. It's the life in your years.",
+    "author": "Abraham Lincoln",
+    "tags": ["life", "meaning"]
+  },
+  {
+    "text": "Nothing is impossible, the word itself says 'I'm possible'!",
+    "author": "Audrey Hepburn",
+    "tags": ["humour", "possibility"]
+  },
+  {
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "tags": ["work", "passion"]
+  },
+  {
+    "text": "If you can't explain it simply, you don't understand it well enough.",
+    "author": "Albert Einstein",
+    "tags": ["simplicity", "understanding"]
+  },
+  {
+    "text": "Strive not to be a success, but rather to be of value.",
+    "author": "Albert Einstein",
+    "tags": ["success", "value"]
+  },
+  {
+    "text": "Two things are infinite: the universe and human stupidity; and I'm not sure about the universe.",
+    "author": "Albert Einstein",
+    "tags": ["humour", "philosophy"]
+  },
+  {
+    "text": "The fool doth think he is wise, but the wise man knows himself to be a fool.",
+    "author": "William Shakespeare",
+    "tags": ["wisdom", "humility"]
+  },
+  {
+    "text": "Love all, trust a few, do wrong to none.",
+    "author": "William Shakespeare",
+    "tags": ["love", "trust"]
+  },
+  {
+    "text": "All that glitters is not gold.",
+    "author": "William Shakespeare",
+    "tags": ["appearance", "wisdom"]
+  },
+  {
+    "text": "It is not in the stars to hold our destiny but in ourselves.",
+    "author": "William Shakespeare",
+    "tags": ["destiny", "self-determination"]
+  },
+  {
+    "text": "The course of true love never did run smooth.",
+    "author": "William Shakespeare",
+    "tags": ["love", "relationships"]
+  },
+  {
+    "text": "To thine own self be true.",
+    "author": "William Shakespeare",
+    "tags": ["integrity", "self-awareness"]
+  },
+  {
+    "text": "There is nothing either good or bad, but thinking makes it so.",
+    "author": "William Shakespeare",
+    "tags": ["philosophy", "perspective"]
+  },
+  {
+    "text": "We know what we are, but know not what we may be.",
+    "author": "William Shakespeare",
+    "tags": ["potential", "self-discovery"]
+  },
+  {
+    "text": "A friend is someone who knows all about you and still loves you.",
+    "author": "Elbert Hubbard",
+    "tags": ["friendship", "love"]
+  },
+  {
+    "text": "Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.",
+    "author": "Marilyn Monroe",
+    "tags": ["individuality", "beauty"]
+  },
+  {
+    "text": "I have no special talent. I am only passionately curious.",
+    "author": "Albert Einstein",
+    "tags": ["curiosity", "learning"]
+  },
+  {
+    "text": "Stay hungry, stay foolish.",
+    "author": "Steve Jobs",
+    "tags": ["curiosity", "ambition"]
+  },
+  {
+    "text": "The more I live, the more I learn. The more I learn, the more I realize, the less I know.",
+    "author": "Michel Legrand",
+    "tags": ["learning", "humility"]
+  },
+  {
+    "text": "A reader lives a thousand lives before he dies, said Jojen. The man who never reads lives only one.",
+    "author": "George R.R. Martin",
+    "tags": ["reading", "books"]
+  },
+  {
+    "text": "Not all those who wander are lost.",
+    "author": "J.R.R. Tolkien",
+    "tags": ["travel", "self-discovery"]
+  },
+  {
+    "text": "It’s the job that’s never started as takes longest to finish.",
+    "author": "J.R.R. Tolkien",
+    "tags": ["procrastination", "action"]
+  },
+  {
+    "text": "All we have to decide is what to do with the time that is given us.",
+    "author": "J.R.R. Tolkien",
+    "tags": ["time", "responsibility"]
+  },
+  {
+    "text": "So many books, so little time.",
+    "author": "Frank Zappa",
+    "tags": ["books", "reading"]
+  },
+  {
+    "text": "A room without books is like a body without a soul.",
+    "author": "Marcus Tullius Cicero",
+    "tags": ["books", "reading"]
+  },
+  {
+    "text": "You can never get a cup of tea large enough or a book long enough to suit me.",
+    "author": "C.S. Lewis",
+    "tags": ["books", "reading"]
+  },
+  {
+    "text": "I find television very educating. Every time somebody turns on the set, I go into the other room and read a book.",
+    "author": "Groucho Marx",
+    "tags": ["humour", "reading"]
+  }
+]

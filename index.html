@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/themes.css">
+</head>
+<body>
+    <header>
+        <h1>Quote Generator</h1>
+        <div class="controls">
+            <div class="search-filter">
+                <input type="search" id="search-input" placeholder="Search by author or text...">
+                <select id="tag-filter">
+                    <option value="">All Tags</option>
+                </select>
+            </div>
+            <button id="theme-toggle" aria-label="Toggle theme">
+                <span class="icon-light">☀️</span>
+                <span class="icon-dark">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#/" class="tab active" data-tab="home">Home</a>
+        <a href="#/favorites" class="tab" data-tab="favorites">Favorites</a>
+        <a href="#/settings" class="tab" data-tab="settings">Settings</a>
+    </nav>
+
+    <main id="app-root">
+        <div id="home-view" class="view">
+            <div id="quote-container" aria-live="polite"></div>
+            <div class="actions">
+                <button id="new-quote-btn">New Quote</button>
+            </div>
+        </div>
+        <div id="favorites-view" class="view" style="display: none;">
+            <h2>Favorites</h2>
+            <div id="favorites-list"></div>
+        </div>
+        <div id="settings-view" class="view" style="display: none;">
+            <h2>Settings</h2>
+            <div class="setting">
+                <label for="daily-quote-toggle">Daily Quote Mode</label>
+                <input type="checkbox" id="daily-quote-toggle">
+            </div>
+        </div>
+    </main>
+
+    <div id="toast-container"></div>
+
+    <script src="assets/js/router.js" type="module"></script>
+    <script src="assets/js/store.js" type="module"></script>
+    <script src="assets/js/quotes.js" type="module"></script>
+    <script src="assets/js/ui.js" type="module"></script>
+    <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

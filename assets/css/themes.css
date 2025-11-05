@@ -1,0 +1,33 @@
+
+[data-theme="dark"] {
+    --text-primary: hsl(210, 10%, 85%);
+    --text-secondary: hsl(210, 10%, 65%);
+    --text-accent: hsl(210, 90%, 60%);
+    --text-inverse: hsl(210, 10%, 15%);
+
+    --bg-primary: hsl(210, 10%, 15%);
+    --bg-secondary: hsl(210, 10%, 20%);
+    --bg-tertiary: hsl(210, 10%, 25%);
+
+    --border-primary: hsl(210, 10%, 30%);
+    --border-secondary: hsl(210, 10%, 25%);
+
+    --shadow-small: 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.44);
+    --shadow-medium: 0 3px 6px rgba(0, 0, 0, 0.36), 0 3px 6px rgba(0, 0, 0, 0.43);
+    --shadow-large: 0 10px 20px rgba(0, 0, 0, 0.39), 0 6px 6px rgba(0, 0, 0, 0.43);
+}
+
+#theme-toggle .icon-light {
+    display: block;
+}
+#theme-toggle .icon-dark {
+    display: none;
+}
+
+[data-theme="dark"] #theme-toggle .icon-light {
+    display: none;
+}
+
+[data-theme="dark"] #theme-toggle .icon-dark {
+    display: block;
+}
